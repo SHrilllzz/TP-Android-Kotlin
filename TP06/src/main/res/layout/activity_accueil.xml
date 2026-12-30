@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Travaux pratiques"
+        android:textSize="24sp" />
+
+    <Button
+        android:id="@+id/btnTp01"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:enabled="false"
+        android:text="TP01" />
+
+    <Button
+        android:id="@+id/btnTp02"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:enabled="false"
+        android:text="TP02" />
+
+    <Button
+        android:id="@+id/btnTp03"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:enabled="false"
+        android:text="TP03" />
+
+    <Button
+        android:id="@+id/btnTp04"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TP04" />
+
+    <Button
+        android:id="@+id/btnTp05"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TP05" />
+
+</LinearLayout>
